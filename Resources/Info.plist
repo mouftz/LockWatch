@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>io.github.mouftz.LockWatch</string>
+	<key>CFBundleName</key><string>LockWatch</string>
+	<key>CFBundleDisplayName</key><string>LockWatch</string>
+	<key>CFBundleExecutable</key><string>LockWatch</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>13.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSCameraUsageDescription</key><string>LockWatch takes a photo of whoever tries to use your Mac while it is locked.</string>
+	<key>NSLocationUsageDescription</key><string>In Lost mode, LockWatch sends your Mac's location to your phone with every alert.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>In Lost mode, LockWatch sends your Mac's location to your phone with every alert.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key><string>In Lost mode, LockWatch sends your Mac's location to your phone with every alert.</string>
+</dict>
+</plist>
